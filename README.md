@@ -10,7 +10,7 @@ The goal is to understand how LLMs work at a system level:
 
 ---
 
-# ⚙️ Prerequisites
+# Prerequisites
 
 ## 1. Python
 - Python 3.10+ installed
@@ -26,7 +26,7 @@ python --version
 git --version
 ```
 
-## Ollama
+## 3. Ollama
 
 Install Ollama: https://ollama.com
 
@@ -44,7 +44,7 @@ ollama run llama3
 
 1. Clone repository
 ```bash
-git clone <repo-url>
+git clone https://github.com/JuergenPower/ai-showcase.git
 cd ai-showcase
 ```
 
