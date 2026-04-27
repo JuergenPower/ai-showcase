@@ -78,5 +78,5 @@ ollama run llama3
 Then run the Python script:
 
 ```bash
-python ask_llm.py
+python src\ask_llm.py
 ```
