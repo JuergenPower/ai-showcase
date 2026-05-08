@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from rag import (
+from .rag import (
     ask_llm_chat,
     build_rag_prompt,
     chunk_text,
